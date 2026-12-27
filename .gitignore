@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/dist/
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Workspace & Media (local user files)
+workspace/*
+!workspace/.gitkeep
+
+# Environment & OS
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.log
